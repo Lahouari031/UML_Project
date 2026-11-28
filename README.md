@@ -49,7 +49,7 @@ The main flow checks, in this order, the active subscription, the weekly quota a
 
 ### Sequence diagram: Cancel a booking
 
-![Sequence diagram: Cancel a booking](diagrams/sequences/cancel-a-booking.png)
+![Sequence diagram: Cancel a booking](diagrams/sequences/cancel-a-booking.drawio.png)
 
 The booking is cancelled, then an `alt` fragment separates a late cancellation (less than 2 hours before the class: the member is notified of the penalty) from an on-time cancellation (the weekly quota credit is restored). An `opt` fragment promotes the first member of the waiting list, creates their booking and notifies them.
 
