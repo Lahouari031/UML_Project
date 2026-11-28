@@ -43,7 +43,7 @@ Actors: Member, Coach, Manager (all inherit from the abstract *Authenticated use
 
 ### Sequence diagram: Book a group class
 
-![Sequence diagram: Book a group class](diagrams/sequences/book-a-group-class.png)
+![Sequence diagram: Book a group class](diagrams/sequences/book-a-group-class.drawio.png)
 
 The main flow checks, in this order, the active subscription, the weekly quota and the free spots, then creates the booking and confirms to the member. Three nested `alt` fragments cover the alternative flows: no active subscription, quota reached (the member can then use *Buy an extra class*) and class full (waiting list).
 
