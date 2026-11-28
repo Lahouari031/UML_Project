@@ -57,19 +57,19 @@ The booking is cancelled, then an `alt` fragment separates a late cancellation (
 
 Page 1: users and subscriptions
 
-![Class diagram, page 1](diagrams/classes/class-1-Users-and-subscriptions.drawio.png)
+![Class diagram, page 1](diagrams/classes/coach-and-track-class-diagram-1%20-%20Users%20and%20subscriptions.drawio.png)
 
 Page 2: group classes and booking
 
-![Class diagram, page 2](diagrams/classes/class-2-booking.drawio.png)
+![Class diagram, page 2](diagrams/classes/coach-and-track-class-diagram-2%20-%20Group%20classes%20and%20booking.drawio.png)
 
 Page 3: payment (Strategy pattern on `PaymentMethod`)
 
-![Class diagram, page 3](diagrams/classes/class-3-payment.drawio.png)
+![Class diagram, page 3](diagrams/classes/coach-and-track-class-diagram-3%20-%20Payment.drawio.png)
 
 Page 4: training and progression
 
-![Class diagram, page 4](diagrams/classes/class-4-training.drawio.png)
+![Class diagram, page 4](diagrams/classes/coach-and-track-class-diagram-4%20-%20Training%20and%20progression.drawio.png)
 
 ## Glossary
 
