@@ -37,7 +37,7 @@ To edit a `.drawio` file, open it on [app.diagrams.net](https://app.diagrams.net
 
 ### Use case diagram
 
-![Use case diagram](diagrams/use-cases/coach-and-track-use-cases.png)
+![Use case diagram](diagrams/use-cases/coach-and-track-use-cases.drawio.png)
 
 Actors: Member, Coach, Manager (all inherit from the abstract *Authenticated user*), plus the external actors Payment Gateway, Scheduler and Notification service.
 
