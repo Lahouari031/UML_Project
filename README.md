@@ -7,7 +7,7 @@ Gym coaching and booking app: coaches build training programs, members book grou
 - GUETARNI Lahouari
 - NANOUX Augustin
 - DELPORTE Roman
-- DEVAUX-RIEVERE Aurélien
+- DEVAUX-RIVIERE Aurélien
 
 ## Project status
 
