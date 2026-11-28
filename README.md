@@ -16,7 +16,6 @@ Gym coaching and booking app: coaches build training programs, members book grou
 | Use case diagram                         | Done (revised) | [`diagrams/use-cases/`](diagrams/use-cases)                          |
 | Sequence diagram: Book a group class     | Done           | [`diagrams/sequences/`](diagrams/sequences)                          |
 | Sequence diagram: Cancel a booking       | Done           | [`diagrams/sequences/`](diagrams/sequences)                          |
-| Sequence diagram: Subscribe to a plan    | To do          |                                                                      |
 | Class diagram (4 pages)                  | Done           | [`diagrams/classes/`](diagrams/classes)                              |
 | Optional: design patterns, other diagrams | Strategy pattern (payment methods) shown in the class diagram | [`diagrams/classes/`](diagrams/classes) |
 
