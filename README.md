@@ -57,7 +57,7 @@ The booking is cancelled, then an `alt` fragment separates a late cancellation (
 
 Page 1: users and subscriptions
 
-![Class diagram, page 1](diagrams/classes/class-1-users-subscriptions.drawio.png)
+![Class diagram, page 1](diagrams/classes/coach-and-track-class-diagram-1 - Users and subscriptions.drawio.png)
 
 Page 2: group classes and booking
 
